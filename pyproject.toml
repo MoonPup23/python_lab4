@@ -21,3 +21,10 @@ explicit_package_bases = true
  [tool.pytest.ini_options]
  pythonpath = ["src"]
  testpaths = ["tests"]
+
+ [build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
