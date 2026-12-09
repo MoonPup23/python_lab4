@@ -1,0 +1,23 @@
+ [project]
+name = "algos"
+version = "0.1"
+description = "description"
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic>=2.14.3"
+]
+
+[dependency-groups]
+dev = [
+    "pre-commit>=4.7.0",
+    "ruff>=0.17.5",
+    "pytest>=9.2.0",
+]
+
+ [tool.mypy]
+mypy_path = "src"
+explicit_package_bases = true
+
+ [tool.pytest.ini_options]
+ pythonpath = ["src"]
+ testpaths = ["tests"]
